@@ -52,7 +52,7 @@ Latest five by push date (UTC).
 
 | Repository | Project language | Last push |
 | :--- | :--- | :--- |
-| [Kova-INC](https://github.com/MoLik-Labs/Kova-INC) | JavaScript | 2026-11-29 |
+| [Kova-INC](https://github.com/MoLik-Labs/Kova-INC) | JavaScript | 2026-11-30 |
 | [STUDY-SITE](https://github.com/MoLik-Labs/STUDY-SITE) | JavaScript | 2026-11-29 |
 | [SHOPCLONE7_PAYOS](https://github.com/MoLik-Labs/SHOPCLONE7_PAYOS) | JavaScript | 2026-11-29 |
 | [OpenBullet2](https://github.com/MoLik-Labs/OpenBullet2) | C# | 2026-11-29 |
