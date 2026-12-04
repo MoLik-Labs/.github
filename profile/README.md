@@ -37,8 +37,8 @@ A daily snapshot of public projects, excluding forks, archives and this profile.
 
 <details><summary>Chart data &amp; reading notes</summary>
 
-- **Release cadence**, oldest week first: 0 · 0 · 0 · 1 · 0 · 0 · 0 · 0
-- **Release archive:** ZMRIG: 1, AAOBF: 0, Kova-INC: 0, MOLIK_WINLIK: 0, OMM: 0
+- **Release cadence**, oldest week first: 0 · 0 · 0 · 1 · 0 · 0 · 0 · 5
+- **Release archive:** OMM: 5, ZMRIG: 1, AAOBF: 0, Kova-INC: 0, MOLIK_WINLIK: 0
 - **License signals:** MIT: 3, Not detected: 3, AGPL-3.0: 1, GPL-3.0: 1, Unclassified: 1
 - **Project origins:** 2026: 9
 
@@ -52,7 +52,7 @@ Latest five by push date (UTC).
 
 | Repository | Project language | Last push |
 | :--- | :--- | :--- |
-| [OMM](https://github.com/MoLik-Labs/OMM) | Python | 2026-12-02 |
+| [OMM](https://github.com/MoLik-Labs/OMM) | Python | 2026-12-03 |
 | [SHOPCLONE7_PAYOS](https://github.com/MoLik-Labs/SHOPCLONE7_PAYOS) | JavaScript | 2026-11-30 |
 | [Kova-INC](https://github.com/MoLik-Labs/Kova-INC) | JavaScript | 2026-11-30 |
 | [STUDY-SITE](https://github.com/MoLik-Labs/STUDY-SITE) | JavaScript | 2026-11-29 |
