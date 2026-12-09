@@ -52,7 +52,7 @@ Latest five by push date (UTC).
 
 | Repository | Project language | Last push |
 | :--- | :--- | :--- |
-| [OMM](https://github.com/MoLik-Labs/OMM) | Python | 2026-12-07 |
+| [OMM](https://github.com/MoLik-Labs/OMM) | Python | 2026-12-08 |
 | [ZMRIG](https://github.com/MoLik-Labs/ZMRIG) | Zig | 2026-12-05 |
 | [Kova-INC](https://github.com/MoLik-Labs/Kova-INC) | JavaScript | 2026-12-05 |
 | [SHOPCLONE7_PAYOS](https://github.com/MoLik-Labs/SHOPCLONE7_PAYOS) | JavaScript | 2026-11-30 |
