@@ -37,7 +37,7 @@ A daily snapshot of public projects, excluding forks, archives and this profile.
 
 <details><summary>Chart data &amp; reading notes</summary>
 
-- **Release cadence**, oldest week first: 0 · 0 · 1 · 0 · 0 · 0 · 0 · 6
+- **Release cadence**, oldest week first: 0 · 0 · 1 · 0 · 0 · 0 · 5 · 1
 - **Release archive:** OMM: 6, ZMRIG: 1, AAOBF: 0, Kova-INC: 0, MOLIK_WINLIK: 0
 - **License signals:** MIT: 3, Not detected: 3, AGPL-3.0: 1, GPL-3.0: 1, Unclassified: 1
 - **Project origins:** 2026: 9
