@@ -29,9 +29,9 @@ A daily snapshot of public projects, excluding forks, archives and this profile.
 <!-- index:start -->
 > **Field notes · 2026.12** — [MOLIK_WINLIK](https://github.com/MoLik-Labs/MOLIK_WINLIK) · Explore the PowerShell side of Windows configuration.
 
-![9 of 9 repositories pushed in the last 30 UTC days; project language counts](assets/pulse.svg)
+![8 of 9 repositories pushed in the last 30 UTC days; project language counts](assets/pulse.svg)
 
-**9 of 9 repositories pushed in the last 30 UTC days.** Each repository counts once. We use GitHub’s primary language except for ZMRIG, classified by its Zig miner core.
+**8 of 9 repositories pushed in the last 30 UTC days.** Each repository counts once. We use GitHub’s primary language except for ZMRIG, classified by its Zig miner core.
 
 ![Release cadence, release archive, detected licenses and repository creation years](assets/observatory.svg)
 
