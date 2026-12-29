@@ -29,15 +29,15 @@ A daily snapshot of public projects, excluding forks, archives and this profile.
 <!-- index:start -->
 > **Field notes · 2026.12** — [MOLIK_WINLIK](https://github.com/MoLik-Labs/MOLIK_WINLIK) · Explore the PowerShell side of Windows configuration.
 
-![6 of 9 repositories pushed in the last 30 UTC days; project language counts](assets/pulse.svg)
+![4 of 9 repositories pushed in the last 30 UTC days; project language counts](assets/pulse.svg)
 
-**6 of 9 repositories pushed in the last 30 UTC days.** Each repository counts once. We use GitHub’s primary language except for ZMRIG, classified by its Zig miner core.
+**4 of 9 repositories pushed in the last 30 UTC days.** Each repository counts once. We use GitHub’s primary language except for ZMRIG, classified by its Zig miner core.
 
 ![Release cadence, release archive, detected licenses and repository creation years](assets/observatory.svg)
 
 <details><summary>Chart data &amp; reading notes</summary>
 
-- **Release cadence**, oldest week first: 1 · 0 · 0 · 0 · 6 · 0 · 0 · 3
+- **Release cadence**, oldest week first: 0 · 0 · 0 · 0 · 6 · 0 · 0 · 3
 - **Release archive:** OMM: 9, ZMRIG: 1, AAOBF: 0, Kova-INC: 0, MOLIK_WINLIK: 0
 - **License signals:** MIT: 3, Not detected: 3, AGPL-3.0: 1, GPL-3.0: 1, Unclassified: 1
 - **Project origins:** 2026: 9
