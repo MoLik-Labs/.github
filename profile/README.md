@@ -27,7 +27,7 @@ MoLik Labs là nơi **NggKhaiz - Raven** và anh em trong lab cùng làm phần 
 A daily snapshot of public projects, excluding forks, archives and this profile. The ring measures repository activity, not individual productivity.
 
 <!-- index:start -->
-> **Field notes · 2026.12** — [MOLIK_WINLIK](https://github.com/MoLik-Labs/MOLIK_WINLIK) · Explore the PowerShell side of Windows configuration.
+> **Field notes · 2027.01** — [Q-FOX-Algorithm](https://github.com/MoLik-Labs/Q-FOX-Algorithm/tree/main/results) · Trace a cube-solving method from engine to results.
 
 ![3 of 9 repositories pushed in the last 30 UTC days; project language counts](assets/pulse.svg)
 
